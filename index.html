@@ -3,112 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
     <link rel="stylesheet" href="css/1-reset.css">
     <link rel="stylesheet" href="css/2-design-system.css">
     <link rel="stylesheet" href="css/3-layout.css">
     <link rel="stylesheet" href="css/4-navigation.css">
     <link rel="stylesheet" href="css/5-components.css">
     <link rel="stylesheet" href="css/6-responsive.css">
+    
     <title>EcoCidadania - Cidades Verdes, Futuro Sustentável</title>
 </head>
 <body>
 
     <header class="main-header">
         <nav class="navbar container">
-            <a href="index.html" class="navbar-logo">
-                <img src="imagens/logo-ecocidadania.png" alt="Logo EcoCidadania">
+            <a href="#/" class="navbar-logo"> <img src="imagens/logo-ecocidadania.png" alt="Logo EcoCidadania">
             </a>
             
-            <input type="checkbox" id="menu-toggle" class="menu-toggle-cb">
-            <label for="menu-toggle" class="menu-toggle-label">
-                <span></span> 
-            </label>
-            
             <ul class="navbar-menu">
-                <li><a href="index.html">Início</a></li>
+                <li><a href="#/">Início</a></li> 
                 <li class="dropdown">
-                    <a href="projetos.html">Projetos</a>
+                    <a href="#/projetos">Projetos</a>
                     <ul class="submenu">
-                        <li><a href="projetos.html#voluntariado">Seja Voluntário</a></li>
-                        <li><a href="projetos.html#doar">Faça uma Doação</a></li>
+                        <li><a href="#/projetos#voluntariado">Seja Voluntário</a></li>
+                        <li><a href="#/projetos#doar">Faça uma Doação</a></li>
                     </ul>
                 </li>
-                <li><a href="cadastro.html" class="btn btn-primario">Cadastre-se</a></li>
+                <li><a href="#/cadastro" class="btn btn-primario">Cadastre-se</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        
-        <section class="banner">
-            <h2>Sua ação transforma. Nosso planeta agradece.</h2>
-            <img src="imagens/banner-home.jpg" alt="Mãos segurando uma pequena muda de árvore...">
-        </section>
-
-        <div class="container">
-
-            <section class="sobre-nos">
-                <div class="row">
-                    <div class="col-8 col-sm-12">
-                        <h2>Quem Somos</h2>
-                        <p>
-                            A EcoCidadania nasceu do sonho de ver nossas cidades mais verdes, limpas e justas. 
-                            Somos uma organização sem fins lucrativos dedicada a promover a educação ambiental,
-                            incentivar a reciclagem e implementar projetos de reflorestamento urbano. 
-                            Acreditamos que pequenas ações locais geram grandes transformações globais.
-                        </p>
-                    </div>
-                    <div class="col-4 col-sm-12">
-                        </div>
-                </div>
-            </section>
-
-        </div> <section class="nossos-pilares">
-            <div class="container">
-                <h2>Nossos Pilares</h2>
-                
-                <div class="row">
-                    <div class="col-4 col-md-6 col-sm-12">
-                        <article>
-                            <h3>Missão</h3>
-                            <p>Promover a conscientização e ações práticas para a sustentabilidade urbana...</p>
-                        </article>
-                    </div>
-
-                    <div class="col-4 col-md-6 col-sm-12">
-                        <article>
-                            <h3>Visão</h3>
-                            <p>Ser uma organização referência no Brasil em ativismo ambiental urbano...</p>
-                        </article>
-                    </div>
-
-                    <div class="col-4 col-md-6 col-sm-12">
-                        <article>
-                            <h3>Valores</h3>
-                            <p>Educação, Ação Comunitária, Transparência, Inovação e Respeito...</p>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-    </main>
+    <main id="app-root"></main>
 
     <footer>
-        <div class="container">
-            <h2>Informações de Contato</h2>
-            
-            <address>
-                Avenida das Árvores, 123 - Bairro Floresta<br>
-                São Paulo, SP - CEP 01234-567<br>
-                Telefone: (11) 91234-5678<br>
-                Email: <a href="mailto:contato@ecocidadania.org.br">contato@ecocidadania.org.br</a>
-            </address>
+        </footer>
 
-            <p>&copy; 2025 EcoCidadania. Todos os direitos reservados.</p>
-        </div>
-    </footer>
-
+    <script type="module" src="js/main.js"></script>
 </body>
 </html>

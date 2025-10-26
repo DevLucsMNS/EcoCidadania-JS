@@ -1,45 +1,6 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/1-reset.css">
-    <link rel="stylesheet" href="css/2-design-system.css">
-    <link rel="stylesheet" href="css/3-layout.css">
-    <link rel="stylesheet" href="css/4-navigation.css">
-    <link rel="stylesheet" href="css/5-components.css">
-    <link rel="stylesheet" href="css/6-responsive.css">
-    <title>Nossos Projetos - EcoCidadania</title>
+export const projetosView = `
 
-    </head>
-<body>
-
-    <header class="main-header">
-        <nav class="navbar container">
-            <a href="index.html" class="navbar-logo">
-                <img src="imagens/logo-ecocidadania.png" alt="Logo EcoCidadania">
-            </a>
-            
-            <input type="checkbox" id="menu-toggle" class="menu-toggle-cb">
-            <label for="menu-toggle" class="menu-toggle-label">
-                <span></span> </label>
-            
-            <ul class="navbar-menu">
-                <li><a href="index.html">Início</a></li>
-                <li class="dropdown">
-                    <a href="projetos.html">Projetos</a>
-                    <ul class="submenu">
-                        <li><a href="#voluntariado">Seja Voluntário</a></li>
-                        <li><a href="#doar">Faça uma Doação</a></li>
-                    </ul>
-                </li>
-                <li><a href="cadastro.html" class="btn btn-primario">Cadastre-se</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <div class="container">
+<div class="container">
 
             <section class="nossos-projetos">
                 <h2>Conheça Nossas Frentes de Atuação</h2>
@@ -113,22 +74,6 @@
                 </div>
             </section>
 
-        </div> </main>
-
-    <footer>
-        <div class="container">
-            <h2>Informações de Contato</h2>
-            
-            <address>
-                Avenida das Árvores, 123 - Bairro Floresta<br>
-                São Paulo, SP - CEP 01234-567<br>
-                Telefone: (11) 91234-5678<br>
-                Email: <a href="mailto:contato@ecocidadania.org.br">contato@ecocidadania.org.br</a>
-            </address>
-
-            <p>&copy; 2025 EcoCidadania. Todos os direitos reservados.</p>
         </div>
-    </footer>
 
-</body>
-</html>
+`;
